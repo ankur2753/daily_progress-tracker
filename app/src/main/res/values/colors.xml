@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="arise_bg">#0A0A0A</color>
+    <color name="arise_surface">#141414</color>
+    <color name="arise_border">#262626</color>
+    <color name="arise_primary_text">#F5F5F5</color>
+    <color name="arise_secondary_text">#888888</color>
+    <color name="arise_accent">#FFFFFF</color>
+    <color name="arise_ice">#60A5FA</color>
+</resources>
